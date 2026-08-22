@@ -17,7 +17,7 @@ function CalendarForm(){
     const [error, setError] = useState(null);
 
     useEffect(() => {
-        fetch ('http://localhost:3000/pets')
+        fetch (`${import.meta.env.VITE_API_URL}/pets`)
             .then ((res) => res.json())
             .then ((data) => setPets(data))
             .catch ((err) => setError(err))
@@ -30,7 +30,7 @@ function CalendarForm(){
     const handleSubmit = async (e) =>{
         e.preventDefault();
         try{
-            const res = await fetch('http://localhost:3000/calendar/', {
+            const res = await fetch(`${import.meta.env.VITE_API_URL}/calendar/`, {
                 method: 'POST',
                 headers: {'Content-Type': 'application/json'},
                 body: JSON.stringify(formData)
@@ -48,7 +48,7 @@ function CalendarForm(){
             <div className = "header">
                 <h1>Add Event or Task</h1>
                 <button id = "cancel-button" type="button" onClick={() => navigate('/calendar')}>Cancel</button>
-            </div>
+            </div> 
 
             {error && <p className="error">{error}</p>}
 

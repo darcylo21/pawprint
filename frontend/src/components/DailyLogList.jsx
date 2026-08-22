@@ -13,11 +13,11 @@ function DailyLogList({petId, viewMode}){
       const url =
         petId === 'all'
           ? viewMode === 'week'
-            ? 'http://localhost:3000/daily/week'
-            : 'http://localhost:3000/daily'
+            ? `${import.meta.env.VITE_API_URL}/daily/week`
+            : `${import.meta.env.VITE_API_URL}/daily`
           : viewMode === 'week'
-            ? `http://localhost:3000/daily/pet/${petId}/week`
-            : `http://localhost:3000/daily/pet/${petId}`;
+            ? `${import.meta.env.VITE_API_URL}/daily/pet/${petId}/week`
+            : `${import.meta.env.VITE_API_URL}/daily/pet/${petId}`;
             
     fetch(url)
       .then((res) => res.json())
@@ -33,7 +33,7 @@ function DailyLogList({petId, viewMode}){
 
     //conutinue with deletion if user confirms
     try {
-      const res = await fetch(`http://localhost:3000/daily/${dailyId}`, {
+      const res = await fetch(`${import.meta.env.VITE_API_URL}/daily/${dailyId}`, {
         method: 'DELETE',
       });
       if (!res.ok) throw new Error('Failed to delete log');

@@ -23,7 +23,7 @@ function DailyLogForm() {
 
     // fetch pets list once component loads 
     useEffect(() => {
-        fetch('http://localhost:3000/pets')
+        fetch(`${import.meta.env.VITE_API_URL}/pets`)
             .then((res) => res.json())
             .then((data) => setPets(data))
             .catch((err) => setError(err));
@@ -33,7 +33,7 @@ function DailyLogForm() {
     useEffect(() => {
         if (!isEditMode) return;
 
-        fetch(`http://localhost:3000/daily/${id}`)
+        fetch(`${import.meta.env.VITE_API_URL}/daily/${id}`)
             .then((res) => res.json())
             .then((data) => {
                 setFormData({
@@ -61,8 +61,8 @@ function DailyLogForm() {
         e.preventDefault();
         try {
             const url = isEditMode
-                ? `http://localhost:3000/daily/${id}`
-                : 'http://localhost:3000/daily';
+                ? `${import.meta.env.VITE_API_URL}/daily/${id}`
+                : `${import.meta.env.VITE_API_URL}/daily`;
             const method = isEditMode ? 'PUT' : 'POST';
 
             const res = await fetch(url, {

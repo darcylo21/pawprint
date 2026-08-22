@@ -9,7 +9,7 @@ function PetList() {
 
   // fetches pets from backend once the component loads
   useEffect(() => {
-    fetch('http://localhost:3000/pets/')
+    fetch(`${import.meta.env.VITE_API_URL}/pets/`)
       .then((res) => res.json())
       .then((data) => setPets(data))
       .catch((err) => setError(err));
@@ -23,7 +23,7 @@ function PetList() {
 
     //conutinue with deletion if user confirms
     try {
-      const res = await fetch(`http://localhost:3000/pets/${petId}`, {
+      const res = await fetch(`${import.meta.env.VITE_API_URL}/pets/${petId}`, {
         method: 'DELETE',
       });
       if (!res.ok) throw new Error('Failed to delete pet');

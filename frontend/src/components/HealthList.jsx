@@ -13,11 +13,11 @@ function HealthList({ petId, viewMode }) {
     const url =
       petId === 'all'
         ? viewMode === 'due'
-          ? 'http://localhost:3000/health/due'
-          : 'http://localhost:3000/health'
+          ? `${import.meta.env.VITE_API_URL}/health/due`
+          : `${import.meta.env.VITE_API_URL}/health`
         : viewMode === 'due'
-          ? `http://localhost:3000/health/pet/${petId}/due`
-          : `http://localhost:3000/health/pet/${petId}`;
+          ? `${import.meta.env.VITE_API_URL}/health/pet/${petId}/due`
+          : `${import.meta.env.VITE_API_URL}/health/pet/${petId}`;
 
     fetch(url)
       .then((res) => res.json())
@@ -33,7 +33,7 @@ function HealthList({ petId, viewMode }) {
 
     //conutinue with deletion if user confirms
     try {
-      const res = await fetch(`http://localhost:3000/health/${recordId}`, {
+      const res = await fetch(`${import.meta.env.VITE_API_URL}/health/${recordId}`, {
         method: 'DELETE',
       });
       if (!res.ok) throw new Error('Failed to delete record');

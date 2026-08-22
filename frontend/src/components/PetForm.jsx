@@ -22,7 +22,7 @@ function PetForm() {
   useEffect(() => {
     if (!isEditMode) return;
 
-    fetch(`http://localhost:3000/pets/${id}`)
+    fetch(`${import.meta.env.VITE_API_URL}/pets/${id}`)
       .then((res) => res.json())
       .then((data) => {
         setFormData({
@@ -48,8 +48,8 @@ function PetForm() {
     e.preventDefault();
     try {
       const url = isEditMode
-        ? `http://localhost:3000/pets/${id}`
-        : 'http://localhost:3000/pets';
+        ? `${import.meta.env.VITE_API_URL}/pets/${id}`
+        : `${import.meta.env.VITE_API_URL}/pets`;
       const method = isEditMode ? 'PUT' : 'POST';
 
       const res = await fetch(url, {

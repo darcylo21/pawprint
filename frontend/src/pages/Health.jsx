@@ -10,7 +10,7 @@ function Health(){
    
         // fetches pets from backend once the component loads
         useEffect(() => {
-        fetch ('http://localhost:3000/pets')
+        fetch (`${import.meta.env.VITE_API_URL}/pets`)
             .then ((res) => res.json())
             .then ((data) => setPets(data))
             .catch ((err) => setError(err))

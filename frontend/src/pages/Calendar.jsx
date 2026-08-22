@@ -13,7 +13,7 @@ function Calendar() {
   const [view, setView] = useState(Views.MONTH);
 
   useEffect(() => {
-  fetch('http://localhost:3000/calendar/upcoming')
+    fetch(`${import.meta.env.VITE_API_URL}/calendar/upcoming`)
     .then((res) => res.json())
     .then((data) => {
       // formatting the data to match the structure expected by react-big-calendar

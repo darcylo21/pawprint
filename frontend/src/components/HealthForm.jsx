@@ -22,7 +22,7 @@ function HealthForm() {
 
     // fetch pets list once component loads 
     useEffect(() => {
-        fetch('http://localhost:3000/pets')
+        fetch(`${import.meta.env.VITE_API_URL}/pets`)
             .then((res) => res.json())
             .then((data) => setPets(data))
             .catch((err) => setError(err));
@@ -32,7 +32,7 @@ function HealthForm() {
     useEffect(() => {
         if (!isEditMode) return;
 
-        fetch(`http://localhost:3000/health/${id}`)
+        fetch(`${import.meta.env.VITE_API_URL}/health/${id}`)
             .then((res) => res.json())
             .then((data) => {
                 setFormData({
@@ -62,8 +62,8 @@ function HealthForm() {
         e.preventDefault();
         try {
             const url = isEditMode
-                ? `http://localhost:3000/health/${id}`
-                : 'http://localhost:3000/health';
+                ? `${import.meta.env.VITE_API_URL}/health/${id}`
+                : `${import.meta.env.VITE_API_URL}/health`;
             const method = isEditMode ? 'PUT' : 'POST';
 
             const res = await fetch(url, {
