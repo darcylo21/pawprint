@@ -1,0 +1,110 @@
+.add-pet-page {
+    background-size: contain;   
+    background-repeat: no-repeat;
+    aspect-ratio: 4096/4624;
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 20px;
+}
+
+.add-pet-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+    gap: 20px;
+    margin: 80px 110px 50px 110px;
+    height: auto;
+}
+
+#dogName, #dogSize{
+    background-image: url('../assets/texts/text-container-one.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 13908/1444;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    height: 70px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#dogSpecies, #dogBirthday{
+    background-image: url('../assets/texts/text-container-two.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 13908/1444;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+    height: 70px;
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+    
+
+}
+
+#dogBreed{
+    background-image: url('../assets/texts/text-container-three.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 13908/1444;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+    height: 70px;
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#add-pet-button {
+    background-image: url('../assets/shared/button-background.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 3420/988;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+    height: 50px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+}

@@ -23,7 +23,7 @@ router.get('/:id', async (req, res) =>{
             WHERE pet_id = ?       
             `, [req.params.id]
         );
-        res.json(rows);
+        res.json(rows[0]); 
     }catch(err){
         console.error(err.message);
         res.status(500).json({error: err.message});
@@ -61,17 +61,20 @@ router.put('/:id', async (req, res) =>{
     }
 })
 
-router.delete('/:id', async (req, res) =>{
-    try{
-        await pool.query(
-            `DELETE FROM pets
-            WHERE pet_id = ?`, [req.params.id]
-        );
+router.delete('/:id', async (req, res) => {
+    try {
+        // Delete related records first (foreign key constraints)
+        await pool.query(`DELETE FROM health_records WHERE pet_id = ?`, [req.params.id]);
+        await pool.query(`DELETE FROM daily_logs WHERE pet_id = ?`, [req.params.id]);
+        await pool.query(`DELETE FROM calendar_logs WHERE pet_id = ?`, [req.params.id]);
+
+        await pool.query(`DELETE FROM pets WHERE pet_id = ?`, [req.params.id]);
+
         res.json({ message: 'Pet deleted successfully' });
-    }catch(err){
+    } catch (err) {
         console.error(err.message);
-        res.status(500).json({error: err.message});
+        res.status(500).json({ error: err.message });
     }
-})
+});
 
 module.exports = router;

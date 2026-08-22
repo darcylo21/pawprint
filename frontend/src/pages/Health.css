@@ -1,0 +1,73 @@
+.health-records {
+  background-color: #edc99e;
+  aspect-ratio: 4096 / 4624;
+}
+
+.add-record-link{
+  background-image: url('../assets/shared/link-button.PNG');
+  background-size: contain;
+  aspect-ratio: 3535/1111;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  height: 40px;
+  padding-top: 15px;
+
+  text-align: center;
+  color: var(--primary);
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+
+.filter-health {
+  display: flex;
+  flex-direction: row;
+  height: 100px;
+  align-items: center;
+
+  margin: 50px 50px 0px 0px;
+}
+
+#pet-select-health {
+  background-image: url('../assets/shared/select.PNG');
+  background-size: contain;   
+  background-position: center;
+  background-repeat: no-repeat;
+  aspect-ratio: 3276/1053;
+
+  font-family: var(--heading);
+  font-size: 1.2rem;
+  color: var(--text);
+  
+  width: 270px;
+  height: 60px;
+
+  border: none;
+  outline: none;
+  background-color: transparent;
+
+  padding: 10px 50px;
+  margin: 0px 200px 0px 20px;
+  box-sizing: border-box;
+
+}
+
+.view-toggle-health button {
+  background-image: url('../assets/shared/button-background.PNG');
+  background-size: contain;   
+  background-position: center;
+  background-repeat: no-repeat;
+  aspect-ratio: 3420/988;
+
+  margin-right:20px;
+
+  font-family: var(--heading);
+  font-size: 1.2rem;
+  color: var(--text);
+  height: 40px;
+
+  border: none;
+  outline: none;
+  background-color: transparent;
+}

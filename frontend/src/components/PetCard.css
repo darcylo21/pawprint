@@ -1,0 +1,48 @@
+.pet-card{
+  background-image: url('../assets/home/pet-card.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  aspect-ratio: 6549 / 2960;
+
+  list-style: none;
+
+  padding: 0px 0px 20px 70px;
+}
+
+.pet-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0;
+  padding-right:100px
+}
+
+.pet-card-header h3 {
+  margin-bottom: 30px;
+  font-size: 1.4rem;
+}
+
+.icon-container-pet{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-right: 20px;
+}
+
+#trash-icon-pet {
+  aspect-ratio: 1548/2508;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 30px;
+  margin-bottom: 10px;
+}
+
+#edit-icon-pet {
+  aspect-ratio: 2508/2508;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 30px;
+  margin-bottom: 10px;
+}

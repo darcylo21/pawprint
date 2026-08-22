@@ -1,0 +1,48 @@
+.daily-log-card {
+  background-image: url('../assets/daily/daily-log-card.PNG');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  aspect-ratio: 7194 / 2673;
+
+  list-style: none;
+
+  padding: 0px 20px 20px 30px;
+}
+
+.daily-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0;
+}
+
+.daily-card-header h3{
+  padding: 10px 00px 0px 80px;
+  margin-top: 0;
+  margin-bottom: 40px;
+  font-size: 1.4rem;
+}
+
+.icon-container {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+#trash-icon-daily {
+  aspect-ratio: 1632/2448;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 25px;
+  margin-bottom: 35px;
+}
+
+#edit-icon-daily {
+  aspect-ratio: 2448/2448;
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 25px;
+  margin-bottom: 35px;
+}

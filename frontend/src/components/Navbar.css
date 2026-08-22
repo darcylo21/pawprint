@@ -1,0 +1,44 @@
+nav {
+  display: flex;
+  gap: 120px;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 20px 0;
+  border-top: 3px solid var(--border);
+  background-color: #edc99eb6;
+  position: sticky;
+  bottom: 0;
+  z-index: 1000;
+}
+
+nav a {
+  width: 100px;
+  height: 90px;
+
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+    
+  text-decoration: none;
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+.home-icon {
+  background-image: url("../assets/icons/home-icon.PNG");
+
+}
+
+.daily {
+  background-image: url("../assets/icons/note-icon.PNG");
+}
+
+.calendar {
+  background-image: url("../assets/icons/calendar-icon.PNG");
+}
+
+.health {
+  background-image: url("../assets/icons/health-icon.PNG");
+}

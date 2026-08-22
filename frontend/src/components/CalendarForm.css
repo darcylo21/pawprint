@@ -1,0 +1,141 @@
+
+.add-event-form{
+    background-image: url('../assets/calendar/calendar-form.PNG');
+    background-size: cover;   
+    background-repeat: no-repeat;
+    aspect-ratio: 1737/2106;
+    margin: 80px 110px 50px 110px;
+    padding: 100px 70px 50px 70px;
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+
+    border: #c28569 solid 3px;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+
+    width: 100%;
+}
+
+#petIdcalendar, #eventDate{
+    background-image: url('../assets/texts/text-container-thirteen.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 3712/1044;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+  
+    width: 100%;
+    height: 70px;
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+}
+
+#typeSelect, #time{
+    background-image: url('../assets/texts/text-container-fourteen.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 3712/1044;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+  
+    width: 100%;
+    height: 70px;
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+}
+
+#titleCalendar{
+    background-image: url('../assets/texts/text-container-twelve.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 5400/720;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+  
+    width: 100%;
+    height: 70px;
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+}
+
+#notesCalendar{
+    background-image: url('../assets/texts/text-container-fifteen.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 7695/2622;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+  
+    width: 100%;
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+}
+
+
+
+#add-event-button {
+    background-image: url('../assets/shared/button-background.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 3420/988;
+
+    font-family: var(--heading);
+    font-size: 1.2rem;
+    color: var(--text);
+    height: 50px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+}
+

@@ -6,8 +6,9 @@ const pool = require('../database');
 router.get('/pet/:pet_id', async (req, res) =>{
     try{
         const [rows] = await pool.query(`
-            SELECT * 
+            SELECT calendar_logs. *, pets.name AS pet_name 
             FROM calendar_logs
+            JOIN pets ON calendar_logs.pet_id = pets.pet_id
             WHERE pet_id = ?`, [req.params.pet_id]
         );
         res.json(rows);
@@ -21,8 +22,9 @@ router.get('/pet/:pet_id', async (req, res) =>{
 router.get('/upcoming', async (req, res) =>{
     try{
         const [rows] = await pool.query(`
-            SELECT *
+            SELECT calendar_logs. *, pets.name AS pet_name 
             FROM calendar_logs 
+            JOIN pets ON calendar_logs.pet_id = pets.pet_id
             WHERE event_date >= CURDATE() ORDER BY event_date ASC
             `);
         res.json(rows);
@@ -33,7 +35,7 @@ router.get('/upcoming', async (req, res) =>{
 })
 
 //create a new calendar log for a pet
-router.post('/pet/:pet_id', async (req, res) =>{
+router.post('/', async (req, res) =>{
     try{
         const {pet_id, type, title, notes, event_date, event_time} = req.body;
         const [result] = await pool.query(`

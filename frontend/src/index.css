@@ -1,0 +1,140 @@
+/* VT323 font from Google Fonts */
+@import url('https://fonts.googleapis.com/css?family=VT323');
+
+:root {
+  --text: #7c614e;
+  --bg: #fff;
+  --border: #7c614e;
+
+  --sans: 'VT323', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'VT323', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'VT323', ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #fff2d6;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 900px;
+  max-width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  border-inline: 3px solid var(--border);
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 2.3rem;
+  letter-spacing: -1.68px;
+  margin: 15px;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+  font-size: 22px;
+  line-height: 145%;
+  letter-spacing: 0.18px;
+}
+
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text);
+  opacity: 1;
+  font-family: var(--heading);
+}
+
+.error-msg {
+  margin-top: 200px;
+  color: rgb(56, 5, 5);
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 35px;
+  background-color: #ead4aa;
+  border-bottom: 3px solid var(--border);
+}
+
+label {
+  align-self: flex-start;
+  font-size: 1.7rem;
+}
+
+#cancel-button {
+  height: 30px;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  background-image: url('./assets/shared/button-background.PNG');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  aspect-ratio: 3420 / 988;
+  font-family: var(--heading);
+  font-size: 1.4rem;
+  color: var(--text);
+}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+.list{
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  padding: 50px 110px 50px 110px;
+}

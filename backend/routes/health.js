@@ -2,13 +2,29 @@ const express = require('express');
 const router = express.Router();
 const pool = require('../database');
 
+//get all the health records  
+router.get('/', async (req, res) =>{
+    try{
+        const [rows] = await pool.query(`
+            SELECT health_records.*, pets.name AS pet_name
+            FROM health_records
+            JOIN pets ON health_records.pet_id = pets.pet_id`
+        );
+        res.json(rows);
+    }catch(err){
+        console.log(err.message);
+        res.status(500).json({error: err.message});
+    }
+})
+
 //gets all health records for a pet
 router.get('/pet/:pet_id', async (req, res) =>{
     try{
         const [rows] = await pool.query(`
-            SELECT *
+            SELECT health_records.*, pets.name AS pet_name
             FROM health_records
-            WHERE pet_id = ?`
+            JOIN pets ON health_records.pet_id = pets.pet_id
+            WHERE health_records.pet_id = ?`
             , [req.params.pet_id]
         );
         res.json(rows);
@@ -18,14 +34,31 @@ router.get('/pet/:pet_id', async (req, res) =>{
     }
 })
 
+//get health records of a certain pet that are due soon
+router.get ('/due', async (req, res) =>{
+    try{
+        const [rows] = await pool.query(`
+            SELECT health_records.*, pets.name AS pet_name
+            FROM health_records
+            JOIN pets ON health_records.pet_id = pets.pet_id
+            WHERE health_records.due_date <= DATE_ADD(CURRENT_DATE(), INTERVAL 7 DAY);`
+            , [req.params.pet_id]);
+        res.json(rows);
+    }catch(err){
+        console.log(err.message);
+        res.status(500).json({error: err.message})
+    }
+})
+
 //get health records that are due for a pet 
 router.get('/pet/:pet_id/due', async (req, res) =>{
     try{
         const [rows] = await pool.query(`
-            SELECT *
+            SELECT health_records.*, pets.name AS pet_name
             FROM health_records 
-            WHERE pet_id = ?
-            AND due_date <= DATE_ADD(CURRENT_DATE(), INTERVAL 7 DAY);
+            JOIN pets ON health_records.pet_id = pets.pet_id
+            WHERE health_records.pet_id = ?
+            AND health_records.due_date <= DATE_ADD(CURRENT_DATE(), INTERVAL 7 DAY);
             `, [req.params.pet_id]);
         res.json(rows);
     }catch(err){
@@ -33,6 +66,26 @@ router.get('/pet/:pet_id/due', async (req, res) =>{
         res.status(500).json({error: err.message});
     }
 })
+
+//get a single health record by id
+router.get('/:id', async (req, res) => {
+    try {
+        const [rows] = await pool.query(`
+            SELECT health_records.*, pets.name AS pet_name
+            FROM health_records
+            JOIN pets ON health_records.pet_id = pets.pet_id
+            WHERE health_records.record_id = ?`
+            , [req.params.id]
+        );
+        if (rows.length === 0) {
+            return res.status(404).json({ error: 'Health record not found' });
+        }
+        res.json(rows[0]);
+    } catch (err) {
+        console.error(err.message);
+        res.status(500).json({ error: err.message });
+    }
+});
 
 //create new health record for pet
 router.post('/', async(req, res) =>{

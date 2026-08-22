@@ -1,0 +1,110 @@
+.rbc-calendar * {
+  border-color: #7c614e !important;
+  border-width: 2px !important;
+}
+
+.add-event-link{
+  background-image: url('../assets/shared/link-button.PNG');
+  background-size: contain;
+  aspect-ratio: 3535/1111;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  height: 40px;
+  padding-top: 15px;
+
+  text-align: center;
+  color: var(--primary);
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+
+.rbc-toolbar{
+  margin-top: 20px;
+}
+
+.rbc-toolbar-label{
+  margin-top: 20px;
+  font-size: 1.7rem;
+  padding: 0;
+  width: 0%;
+}
+
+.rbc-toolbar button:hover{
+  transform: scale(1.05);
+  filter: brightness(1.1);
+
+  
+  border: none;
+  outline: none;
+  background-color: transparent;
+
+  box-shadow: none;
+  background-color: transparent;
+}
+
+
+.rbc-btn-group{
+  margin-top: 20px;
+}
+
+.rbc-btn-group button{
+  background-image: url('../assets/shared/button-background.PNG');
+  background-size: contain;   
+  background-position: center;
+  background-repeat: no-repeat;
+  aspect-ratio: 3420/988;
+
+  width: 90px;
+  height: 35px;
+
+  font-family: var(--heading);
+  font-size: 1.3rem;
+
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+
+.rbc-toolbar button.rbc-active,
+.rbc-toolbar button.rbc-active:hover,
+.rbc-toolbar button.rbc-active:focus,  
+.rbc-toolbar button:active:hover
+ {
+  background-image: url('../assets/shared/button-background.PNG');
+  filter: brightness(1.25);
+
+  border: none;
+  outline: none;
+  background-color: transparent;
+
+  box-shadow: none;
+  background-color: transparent;
+}
+
+.rbc-toolbar button:focus{
+  border: none;
+  outline: none;
+  background-color: transparent;
+
+  box-shadow: none;
+  background-color: transparent;
+}
+
+.rbc-off-range-bg {
+  background-color: #f1e4c3;
+}
+
+.rbc-today {
+  background-color: #ebbb81b4;
+}
+
+.rbc-month-row {
+  min-height: 130px;
+}
+
+.rbc-event, .rbc-event-content{
+  background-color: #edc99e;
+}
+

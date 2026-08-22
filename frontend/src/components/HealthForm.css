@@ -1,0 +1,78 @@
+.add-health-record-page{
+    background-color: #edc99e;
+}
+
+.add-health-rec-form{
+    background-image: url('../assets/health/health-form.PNG');
+    background-size: cover;   
+    background-repeat: no-repeat;
+    aspect-ratio: 1782/1989;
+    margin: 80px 110px 50px 110px;
+    padding: 100px 100px 50px 100px;
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+
+    border: #c28569 solid 3px;
+}
+
+#health-rec-icon{
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 2/2;
+
+    width: 100px;
+    height: 100px;
+
+    margin-bottom: 50px;
+}
+
+
+
+#petIdhealth, #type, #dateAdministered, #dueDate, #title, #notesHealth{
+    background-image: url('../assets/texts/text-container-eleven.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 5208/744;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+  
+    width: 100%;
+    height: 70px;
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+}
+
+#add-rec-button {
+    background-image: url('../assets/shared/button-background.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 3420/988;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+    height: 50px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+}
+

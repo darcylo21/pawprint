@@ -1,0 +1,223 @@
+.add-daily-log-page {
+    background-size: contain;   
+    background-repeat: no-repeat;
+    aspect-ratio: 4096/4624;
+    background-color: #e4ab7b;
+}
+
+.add-daily-log-form {
+    background-image: url('../assets/daily/daily-log-form.PNG');
+    background-size: cover;   
+    background-repeat: no-repeat;
+    aspect-ratio: 4221/4725;
+    margin: 80px 110px 50px 110px;
+    padding: 100px 0 50px 0;
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.form-group-one, .form-group-two, .form-group-three {
+    display: flex;
+    gap: 90px;
+    margin: 0 100px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+#petId{
+    background-image: url('../assets/texts/text-container-four.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 3363/1180;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+  
+    width: 100%;
+    height: 70px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#date{
+    background-image: url('../assets/texts/text-container-five.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 4307/1180;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+  
+    width: 100%;
+    height: 70px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#weight{
+    background-image: url('../assets/texts/text-container-six.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 2655/1180;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+  
+    width: 100%;
+    height: 70px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#diet{
+    background-image: url('../assets/texts/text-container-seven.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 5015/1180;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+  
+    width: 100%;
+    height: 70px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#restroomBreak{
+    background-image: url('../assets/texts/text-container-eight.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 4779/1180;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+  
+    width: 100%;
+    height: 70px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#mood{
+    background-image: url('../assets/texts/text-container-nine.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 2950/1180;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+  
+    width: 100%;
+    height: 70px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#notes{
+    background-image: url('../assets/texts/text-container-ten.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 7448/2695;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+  
+    width: 100%;
+    height: 200px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+    padding: 10px 30px;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+
+}
+
+#add-log-button {
+    background-image: url('../assets/shared/button-background.PNG');
+    background-size: contain;   
+    background-position: center;
+    background-repeat: no-repeat;
+    aspect-ratio: 3420/988;
+
+    font-family: var(--heading);
+    font-size: 1.4rem;
+    color: var(--text);
+    height: 50px;
+
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+
+}
