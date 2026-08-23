@@ -91,4 +91,7 @@ Frontend runs at `http://localhost:5173`.
 - Photo uploads for pet profiles
 
 ## Live Demo
-_(link coming soon)_
+https://pawprint-ecru.vercel.app/
+
+Please note that the backend is hosted on a free tier and may take 30-60 seconds to
+respond on the first request after a period of inactivity :3
