@@ -1,6 +1,6 @@
 # PawPrint :3
 
-A full-stack web app for pet owners to track their pets' daily health, upcoming vaccines/checkups, and important dates — all in one place.
+A full-stack web app for pet owners to track their pets' daily health, upcoming vaccines/checkups, and important dates!
 
 ## Features
 
